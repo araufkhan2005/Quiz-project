@@ -1,0 +1,83 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Web Development Quiz</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div class="container">
+
+<div id="start-page" class="page active">
+<h1>Web Development Quiz</h1>
+<p class="subtitle">Test your knowledge of HTML, CSS and JavaScript.</p>
+
+<div class="info">
+<p><strong>Total Questions:</strong> 20</p>
+<p><strong>Question Time:</strong> 15 Seconds</p>
+<p><strong>Total Time:</strong> 5 Minutes</p>
+</div>
+
+<p class="instruction">
+Read each question carefully and select the correct answer.
+Try to complete all questions before the timer ends.
+</p>
+
+<button onclick="startQuiz()">Start Quiz</button>
+</div>
+
+<div id="question-page" class="page">
+
+<div class="top-info">
+<span id="question-number">Question 1 / 20</span>
+<span id="total-timer">Total Time: 05:00</span>
+</div>
+
+<div class="progress-container">
+<div id="progress-bar"></div>
+</div>
+
+<div class="timer-box">
+Time Left: <span id="question-timer">15</span>s
+</div>
+
+<h2 id="question">Question will appear here</h2>
+
+<div id="options"></div>
+
+<p id="feedback"></p>
+
+<button id="next-button" onclick="nextQuestion()" disabled>
+Next Question
+</button>
+
+</div>
+
+<div id="end-page" class="page">
+
+<h1>Quiz Completed!</h1>
+
+<p class="subtitle">Here is your final result.</p>
+
+<div class="result-box">
+<h2 id="final-score">0 / 20</h2>
+<p>Final Score</p>
+
+<div class="result-details">
+<p>Correct Answers: <span id="correct-count">0</span></p>
+<p>Wrong Answers: <span id="wrong-count">0</span></p>
+<p>Unanswered: <span id="unanswered-count">0</span></p>
+</div>
+</div>
+
+<button onclick="restartQuiz()">Restart Quiz</button>
+
+</div>
+
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>
